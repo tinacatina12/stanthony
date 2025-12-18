@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline | St. Anthony Mutungo</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #4b1e2b 0%, #2a0f1a 100%);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        .icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: #ffd100;
+        }
+        button {
+            background: #d6302e;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            background: #b52624;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">📚</div>
+        <h1>You're Offline</h1>
+        <p>It seems you've lost your internet connection. Some school information is still available offline. Please reconnect to access all features.</p>
+        <p>Key offline features:</p>
+        <ul style="text-align: left; opacity: 0.9; margin-bottom: 30px;">
+            <li>Admissions information</li>
+            <li>Contact details</li>
+            <li>School programs</li>
+            <li>Fee structure</li>
+        </ul>
+        <button onclick="location.reload()">Try Again</button>
+    </div>
+</body>
+</html>

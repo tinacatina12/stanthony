@@ -1,0 +1,2416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#4b1e2b">
+    <title>St. Anthony Mutungo | Nursery and Primary School</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" href="/icons/192.png">
+    
+    <!-- Meta Tags for SEO & Social -->
+    <meta name="description" content="St. Anthony Mutungo Nursery and Primary School - Quality education fostering academic excellence, creativity, and fear of God since 2011.">
+    <meta name="keywords" content="school, education, nursery, primary, Uganda, Kampala, Mutungo, St. Anthony">
+    <meta property="og:title" content="St. Anthony Mutungo Nursery and Primary School">
+    <meta property="og:description" content="Quality education fostering academic excellence, creativity, and fear of God.">
+    <meta property="og:image" content="https://stanthonymutungo.com/images/og-image.jpg">
+    <meta property="og:url" content="https://stanthonymutungo.com">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "St. Anthony Mutungo Nursery and Primary School",
+        "url": "https://stanthonymutungo.com",
+        "logo": "https://stanthonymutungo.com/logo.png",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Mutungo",
+            "addressLocality": "Kampala",
+            "addressRegion": "Central",
+            "addressCountry": "UG"
+        },
+        "telephone": "+256-774-358857",
+        "email": "info@stanthonymutungo.com",
+        "openingHours": "Mo-Fr 07:30-17:00, Sa 08:00-13:00",
+        "founder": {
+            "@type": "Person",
+            "name": "Founder",
+            "alumniOf": "Kyambogo University"
+        },
+        "foundingDate": "2011-01-01",
+        "numberOfStudents": "400+",
+        "educationalProgram": "Nursery and Primary Education",
+        "curriculum": "Uganda National Curriculum"
+    }
+    </script>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Lottie Player -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    
+    <style>
+        :root {
+            --primary-red: #d6302e;
+            --maroon: #4b1e2b;
+            --cream-bg: #f3e9dd;
+            --uganda-black: #000000;
+            --uganda-yellow: #ffd100;
+            --uganda-red: #d6302e;
+            --uganda-green: #009639;
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+            --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.12);
+            --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.2);
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        /* Preloader */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--maroon);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .preloader-content {
+            text-align: center;
+            color: white;
+        }
+        
+        .loader {
+            width: 60px;
+            height: 60px;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            border-top: 5px solid white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Accessibility */
+        .skip-to-content {
+            position: absolute;
+            left: -9999px;
+            z-index: 999;
+            padding: 1em;
+            background-color: var(--primary-red);
+            color: white;
+            text-decoration: none;
+        }
+        
+        .skip-to-content:focus {
+            left: 50%;
+            transform: translateX(-50%);
+            top: 10px;
+        }
+        
+        /* Focus styles for accessibility */
+        *:focus {
+            outline: 3px solid var(--primary-red);
+            outline-offset: 3px;
+        }
+        
+        button:focus, a:focus {
+            outline: 3px solid var(--primary-red);
+            outline-offset: 3px;
+        }
+        
+        body {
+            font-family: 'Merriweather', serif;
+            background-color: var(--cream-bg);
+            color: #333;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        
+        /* High contrast mode support */
+        @media (prefers-contrast: high) {
+            body {
+                background-color: #fff;
+                color: #000;
+            }
+        }
+        
+        /* Reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+        
+        h1, h2, h3, h4, h5, h6, .navbar-brand {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-red);
+            border-color: var(--primary-red);
+            padding: 12px 30px;
+            font-weight: 500;
+            transition: var(--transition-smooth);
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-primary:hover, .btn-primary:focus {
+            background-color: #b52624;
+            border-color: #b52624;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+        
+        .bg-primary {
+            background-color: var(--primary-red) !important;
+        }
+        
+        .text-primary {
+            color: var(--primary-red) !important;
+        }
+        
+        .bg-maroon {
+            background-color: var(--maroon);
+        }
+        
+        /* Sticky CTA */
+        .sticky-cta {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            display: flex;
+            gap: 10px;
+        }
+        
+        .cta-button {
+            background: var(--primary-red);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 15px 25px;
+            font-weight: 600;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition-smooth);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .cta-button:hover, .cta-button:focus {
+            transform: translateY(-5px);
+            background: #b52624;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .sticky-cta {
+                bottom: 20px;
+                right: 20px;
+                flex-direction: column;
+            }
+            
+            .cta-button {
+                padding: 12px 20px;
+                font-size: 14px;
+            }
+        }
+        
+        .uganda-stripe {
+            height: 8px;
+            background: linear-gradient(to right, var(--uganda-black) 25%, var(--uganda-yellow) 25%, var(--uganda-yellow) 50%, var(--uganda-red) 50%, var(--uganda-red) 75%, var(--uganda-green) 75%);
+        }
+        
+        /* Glassmorphism */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+        }
+        
+        /* Hero Section with 3D Effect */
+        .hero-section {
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+        
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: var(--maroon);
+            background-image: linear-gradient(to bottom, var(--maroon), #2a0f1a);
+            z-index: -2;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(75, 30, 43, 0.9) 0%, rgba(42, 15, 26, 0.8) 100%);
+            z-index: -1;
+        }
+        
+        .hero-content {
+            z-index: 1;
+            color: white;
+            position: relative;
+        }
+        
+        .school-name {
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            font-weight: 800;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+        
+        .motto {
+            font-size: clamp(1.2rem, 4vw, 1.8rem);
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+            opacity: 0.95;
+        }
+        
+        /* Stats Counter */
+        .stats-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, var(--maroon) 0%, #2a0f1a 100%);
+            color: white;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            font-family: 'Poppins', sans-serif;
+            color: var(--uganda-yellow);
+            line-height: 1;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .apply-badge {
+            background: linear-gradient(135deg, var(--primary-red) 0%, #b52624 100%);
+            color: white;
+            font-size: 1.5rem;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            transition: var(--transition-smooth);
+            box-shadow: var(--shadow-lg);
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .apply-badge:hover, .apply-badge:focus {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 12px 30px rgba(214, 48, 46, 0.3);
+            color: white;
+        }
+        
+        .section-padding {
+            padding: 100px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 60px 0;
+            }
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 3rem;
+            padding-bottom: 1rem;
+            text-align: center;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary-red), var(--uganda-yellow));
+            border-radius: 2px;
+        }
+        
+        .card {
+            border: none;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-smooth);
+            border-radius: 16px;
+            overflow: hidden;
+            height: 100%;
+            background: white;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* Flip Card Enhancement */
+        .flip-card {
+            perspective: 1000px;
+            height: 320px;
+            width: 100%;
+        }
+        
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+        
+        .flip-card:hover .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+        
+        .flip-card-back {
+            background: linear-gradient(135deg, var(--maroon) 0%, #2a0f1a 100%);
+            color: white;
+            transform: rotateY(180deg);
+        }
+        
+        /* Modern Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+            padding: 20px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+        
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .lightbox.active {
+            display: flex;
+        }
+        
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: white;
+            font-size: 2rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            z-index: 2001;
+            padding: 10px;
+        }
+        
+        /* Floating WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 100px;
+            right: 30px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: var(--shadow-lg);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: pulse 2s infinite;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+        
+        .whatsapp-float:hover, .whatsapp-float:focus {
+            transform: scale(1.1);
+            background-color: #1da851;
+            color: white;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+        
+        /* Navigation */
+        .navbar {
+            background-color: var(--maroon) !important;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            padding: 15px 0;
+        }
+        
+        .navbar.scrolled {
+            background-color: rgba(75, 30, 43, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-md);
+            padding: 10px 0;
+        }
+        
+        .navbar-brand {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .nav-link {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            margin: 0 8px;
+            color: white !important;
+            position: relative;
+            padding: 8px 0 !important;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-red);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover:after, .nav-link.active:after {
+            width: 100%;
+        }
+        
+        .contact-info {
+            background-color: var(--maroon);
+            color: white;
+            padding: 12px 0;
+            font-size: 0.9rem;
+        }
+        
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .contact-info a:hover {
+            color: var(--primary-red);
+        }
+        
+        /* Footer Enhancement */
+        .footer {
+            background: linear-gradient(135deg, #1a0a12 0%, var(--maroon) 100%);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer h5 {
+            color: var(--uganda-yellow);
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .footer a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition-smooth);
+        }
+        
+        .social-links a:hover {
+            background: var(--primary-red);
+            transform: translateY(-3px);
+        }
+        
+        /* Timeline Enhancement */
+        .timeline {
+            position: relative;
+            max-width: 1200px;
+            margin: 40px auto 0;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background: linear-gradient(to bottom, var(--primary-red), var(--uganda-yellow));
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+        
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background-color: white;
+            border: 4px solid var(--primary-red);
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+            box-shadow: 0 0 0 4px rgba(214, 48, 46, 0.2);
+        }
+        
+        .left {
+            left: 0;
+        }
+        
+        .right {
+            left: 50%;
+        }
+        
+        .left::after {
+            right: -12px;
+        }
+        
+        .right::after {
+            left: -12px;
+        }
+        
+        .timeline-content {
+            padding: 25px;
+            background: white;
+            position: relative;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-smooth);
+        }
+        
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        /* Admin Portal Styles */
+        .admin-portal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 3000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .admin-portal.active {
+            display: flex;
+        }
+        
+        .admin-login {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .admin-dashboard {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: white;
+            z-index: 3001;
+            overflow-y: auto;
+        }
+        
+        .admin-dashboard.active {
+            display: block;
+        }
+        
+        /* Payment Modal */
+        .payment-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 4000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .payment-modal.active {
+            display: flex;
+        }
+        
+        .payment-content {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 992px) {
+            .hero-section {
+                min-height: 90vh;
+            }
+            
+            .stat-number {
+                font-size: 2.8rem;
+            }
+            
+            .flip-card {
+                height: 280px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                min-height: 80vh;
+                text-align: center;
+            }
+            
+            .school-name {
+                font-size: 2.5rem;
+            }
+            
+            .motto {
+                font-size: 1.2rem;
+            }
+            
+            .stat-item {
+                margin-bottom: 30px;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+            }
+            
+            .apply-badge {
+                font-size: 1.2rem;
+                padding: 12px 30px;
+            }
+            
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 80px;
+                right: 20px;
+                font-size: 25px;
+            }
+            
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            
+            .timeline-item::after {
+                left: 21px;
+            }
+            
+            .right {
+                left: 0%;
+            }
+            
+            .cta-button {
+                font-size: 14px;
+                padding: 10px 20px;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                gap: 15px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .section-padding {
+                padding: 50px 0;
+            }
+            
+            .navbar-brand {
+                font-size: 1.5rem;
+            }
+            
+            .admin-login, .payment-content {
+                padding: 25px;
+                margin: 15px;
+            }
+            
+            .footer {
+                padding: 40px 0 20px;
+                text-align: center;
+            }
+            
+            .social-links {
+                justify-content: center;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Print Styles */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            
+            body {
+                background: white;
+                color: black;
+            }
+            
+            .card {
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+        }
+        
+        /* Dark Mode Support */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #121212;
+                color: #e0e0e0;
+            }
+            
+            .card {
+                background-color: #1e1e1e;
+                color: #e0e0e0;
+            }
+            
+            .timeline-content {
+                background-color: #1e1e1e;
+                color: #e0e0e0;
+            }
+        }
+        
+        /* Form Success Animation */
+        .success-animation {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 5000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .success-animation.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        /* Lottie Animation Container */
+        .lottie-container {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto;
+        }
+        
+        /* Floating Elements Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to Content Link for Accessibility -->
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="loader"></div>
+            <h2>St. Anthony Mutungo</h2>
+            <p>Loading... Please wait</p>
+        </div>
+    </div>
+    
+    <!-- Uganda Stripe -->
+    <div class="uganda-stripe"></div>
+    
+    <!-- Contact Info Bar -->
+    <div class="contact-info">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span><i class="fas fa-map-marker-alt me-2" aria-hidden="true"></i> Mutungo, Kampala, Uganda</span>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <span><i class="fas fa-phone me-2" aria-hidden="true"></i> 
+                        <a href="tel:+256774358857">+256 774 358857</a> | 
+                        <a href="tel:+256752578565">+256 752 578565</a> | 
+                        <a href="tel:+256782199475">+256 782 199475</a>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home" aria-label="St. Anthony Mutungo Home">
+                <i class="fas fa-school me-2" aria-hidden="true"></i>
+                ST. ANTHONY MUTUNGO
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home" aria-current="page">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#programs">Programs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#admissions">Admissions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#staff">Staff</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#news">News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-primary ms-2" onclick="openAdminPortal()">Admin Portal</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-section" aria-label="School Introduction">
+        <div id="particles-js"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content" id="main-content">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="school-name mb-3">ST. ANTHONY MUTUNGO</h1>
+                    <p class="motto">"Quality Education for Holistic Development"</p>
+                    <p class="lead mb-4">Nursery & Primary School | Founded 2011 | Mutungo, Kampala</p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="#admissions" class="apply-badge" aria-label="Apply for admission">
+                            <i class="fas fa-pencil-alt me-2" aria-hidden="true"></i>Apply Now
+                        </a>
+                        <button class="apply-badge" onclick="openPaymentModal()" aria-label="Pay school fees">
+                            <i class="fas fa-credit-card me-2" aria-hidden="true"></i>Pay Fees
+                        </button>
+                        <button class="apply-badge" onclick="openTourBooking()" aria-label="Book a school tour">
+                            <i class="fas fa-calendar-alt me-2" aria-hidden="true"></i>Book Tour
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Counter Section -->
+    <section class="stats-section" aria-label="School Statistics">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="400">0</span>
+                        <span class="stat-label">Students</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="25">0</span>
+                        <span class="stat-label">Teachers</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="12">0</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="100">0</span>
+                        <span class="stat-label">% Success Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="section-padding" aria-label="About Our School">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title">About Our School</h2>
+                    <p class="lead">Nurturing young minds since 2011 with quality education and moral values</p>
+                </div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-lg-6 mb-4" data-aos="fade-right">
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h3 class="card-title mb-3">Our Story</h3>
+                            <p class="card-text">Founded in 2011 by a Kyambogo University graduate, St. Anthony Mutungo began as a small nursery school with just 40 students. Inspired by St. Anthony's love for children, we've grown into a respected educational institution serving over 400 students from nursery through primary seven.</p>
+                            <p class="card-text">Our journey started with three nursery classes: Baby, Middle, and Top class. Today, we offer comprehensive education that combines academic excellence with character development and Christian values.</p>
+                            <div class="mt-4">
+                                <h4>Why Choose Us?</h4>
+                                <ul>
+                                    <li>Experienced, qualified teaching staff</li>
+                                    <li>Small class sizes for individual attention</li>
+                                    <li>Modern teaching methods and resources</li>
+                                    <li>Safe and nurturing environment</li>
+                                    <li>Holistic approach to education</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 mb-4" data-aos="fade-left">
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h3 class="card-title mb-3">Our Values & Philosophy</h3>
+                            <div class="row mt-4">
+                                <div class="col-md-6 mb-4">
+                                    <div class="text-center p-3">
+                                        <i class="fas fa-cross fa-2x text-primary mb-3" aria-hidden="true"></i>
+                                        <h5>Christian Values</h5>
+                                        <p>Fostering moral development and spiritual growth</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <div class="text-center p-3">
+                                        <i class="fas fa-graduation-cap fa-2x text-primary mb-3" aria-hidden="true"></i>
+                                        <h5>Academic Excellence</h5>
+                                        <p>Consistent top performance in national exams</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <div class="text-center p-3">
+                                        <i class="fas fa-users fa-2x text-primary mb-3" aria-hidden="true"></i>
+                                        <h5>Community</h5>
+                                        <p>Building strong relationships with parents and community</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <div class="text-center p-3">
+                                        <i class="fas fa-lightbulb fa-2x text-primary mb-3" aria-hidden="true"></i>
+                                        <h5>Innovation</h5>
+                                        <p>Embracing modern teaching technologies and methods</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Programs Section -->
+    <section id="programs" class="section-padding bg-light" aria-label="Academic Programs">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">Our Programs</h2>
+                    <p>Comprehensive curriculum designed for holistic development</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="card h-100 program-card">
+                        <div class="card-body p-4">
+                            <div class="text-center mb-4">
+                                <i class="fas fa-baby fa-3x text-primary mb-3" aria-hidden="true"></i>
+                                <h3 class="card-title">Nursery School</h3>
+                            </div>
+                            <p class="card-text">Our nursery program provides a caring and stimulating environment for children aged 3-5 years.</p>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Baby Class (3-4 years)</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Middle Class (4-5 years)</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Top Class (5-6 years)</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Play-based learning</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Early literacy & numeracy</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 program-card">
+                        <div class="card-body p-4">
+                            <div class="text-center mb-4">
+                                <i class="fas fa-book-open fa-3x text-primary mb-3" aria-hidden="true"></i>
+                                <h3 class="card-title">Primary School</h3>
+                            </div>
+                            <p class="card-text">Comprehensive primary education following the Uganda National Curriculum.</p>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Primary 1-7 (6-13 years)</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Core subjects (English, Math, Science)</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Social Studies & RE</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Computer studies</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Preparation for PLE</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 program-card">
+                        <div class="card-body p-4">
+                            <div class="text-center mb-4">
+                                <i class="fas fa-futbol fa-3x text-primary mb-3" aria-hidden="true"></i>
+                                <h3 class="card-title">Extracurricular</h3>
+                            </div>
+                            <p class="card-text">Enrichment programs for holistic development and talent nurturing.</p>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Sports & Athletics</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Music, Dance & Drama</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Art & Craft Club</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Science Club</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2" aria-hidden="true"></i> Scripture Union</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Admissions Section -->
+    <section id="admissions" class="section-padding" aria-label="Admissions Information">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">Admissions</h2>
+                    <p>Begin your child's educational journey with us</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card glass-card">
+                        <div class="card-body p-4 p-md-5">
+                            <h3 class="card-title text-center mb-4">Admission Process</h3>
+                            
+                            <div class="timeline">
+                                <div class="timeline-item left" data-aos="fade-right">
+                                    <div class="timeline-content">
+                                        <h4><i class="fas fa-phone-alt text-primary me-2" aria-hidden="true"></i>Step 1: Inquiry</h4>
+                                        <p>Contact our admissions office via phone, email, or visit to learn about programs, fees, and availability.</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item right" data-aos="fade-left">
+                                    <div class="timeline-content">
+                                        <h4><i class="fas fa-school text-primary me-2" aria-hidden="true"></i>Step 2: School Tour</h4>
+                                        <p>Schedule a campus visit to meet our staff, see facilities, and experience our learning environment.</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item left" data-aos="fade-right">
+                                    <div class="timeline-content">
+                                        <h4><i class="fas fa-file-alt text-primary me-2" aria-hidden="true"></i>Step 3: Application</h4>
+                                        <p>Submit completed application form with required documents. Assessment may be scheduled if needed.</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item right" data-aos="fade-left">
+                                    <div class="timeline-content">
+                                        <h4><i class="fas fa-user-check text-primary me-2" aria-hidden="true"></i>Step 4: Enrollment</h4>
+                                        <p>Complete enrollment by submitting all documents and paying necessary fees to secure placement.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-md-6 mb-4" data-aos="fade-up">
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h3 class="card-title">Fee Structure (2025)</h3>
+                            <div class="table-responsive">
+                                <table class="table table-striped" aria-label="School fee structure">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Program</th>
+                                            <th scope="col">Tuition</th>
+                                            <th scope="col">Development</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Nursery</td>
+                                            <td>800,000 UGX</td>
+                                            <td>200,000 UGX</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Primary 1-3</td>
+                                            <td>900,000 UGX</td>
+                                            <td>250,000 UGX</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Primary 4-7</td>
+                                            <td>1,000,000 UGX</td>
+                                            <td>300,000 UGX</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="alert alert-info mt-3" role="alert">
+                                <i class="fas fa-info-circle me-2" aria-hidden="true"></i>
+                                Flexible payment plans and sibling discounts available
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h3 class="card-title">Required Documents</h3>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-file-contract text-primary me-3" aria-hidden="true"></i>
+                                    Completed application form
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-certificate text-primary me-3" aria-hidden="true"></i>
+                                    Birth certificate (copy)
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-file-signature text-primary me-3" aria-hidden="true"></i>
+                                    Previous school reports
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-image text-primary me-3" aria-hidden="true"></i>
+                                    4 passport photos
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-syringe text-primary me-3" aria-hidden="true"></i>
+                                    Immunization records
+                                </li>
+                                <li class="list-group-item d-flex align-items-center">
+                                    <i class="fas fa-envelope text-primary me-3" aria-hidden="true"></i>
+                                    Transfer letter (if applicable)
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-padding bg-light" aria-label="School Gallery">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">School Gallery</h2>
+                    <p>Moments of learning, growth, and achievement</p>
+                </div>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Gallery items with optimized images -->
+                <div class="gallery-item" data-aos="zoom-in" onclick="openLightbox(1)">
+                    <picture>
+                        <source type="image/webp" srcset="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=300&fit=crop&auto=format&webp">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=300&fit=crop&auto=format" 
+                             alt="Students learning in classroom" 
+                             loading="lazy">
+                    </picture>
+                    <div class="gallery-overlay">
+                        <h5>Classroom Learning</h5>
+                        <small>Interactive lessons in progress</small>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100" onclick="openLightbox(2)">
+                    <picture>
+                        <source type="image/webp" srcset="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400&h=300&fit=crop&auto=format&webp">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400&h=300&fit=crop&auto=format" 
+                             alt="Students in school uniforms" 
+                             loading="lazy">
+                    </picture>
+                    <div class="gallery-overlay">
+                        <h5>School Assembly</h5>
+                        <small>Morning assembly gathering</small>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200" onclick="openLightbox(3)">
+                    <picture>
+                        <source type="image/webp" srcset="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=400&h=300&fit=crop&auto=format&webp">
+                        <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=400&h=300&fit=crop&auto=format" 
+                             alt="Teacher helping students" 
+                             loading="lazy">
+                    </picture>
+                    <div class="gallery-overlay">
+                        <h5>Teacher Guidance</h5>
+                        <small>Individual attention and support</small>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" onclick="openLightbox(4)">
+                    <picture>
+                        <source type="image/webp" srcset="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=400&h=300&fit=crop&auto=format&webp">
+                        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=400&h=300&fit=crop&auto=format" 
+                             alt="School sports activities" 
+                             loading="lazy">
+                    </picture>
+                    <div class="gallery-overlay">
+                        <h5>Sports Day</h5>
+                        <small>Annual sports competition</small>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100" onclick="openLightbox(5)">
+                    <picture>
+                        <source type="image/webp" srcset="https://images.unsplash.com/photo-1497636577773-f1231844b336?w=400&h=300&fit=crop&auto=format&webp">
+                        <img src="https://images.unsplash.com/photo-1497636577773-f1231844b336?w=400&h=300&fit=crop&auto=format" 
+                             alt="Science laboratory experiment" 
+                             loading="lazy">
+                    </picture>
+                    <div class="gallery-overlay">
+                        <h5>Science Lab</h5>
+                        <small>Hands-on experiments</small>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200" onclick="openLightbox(6)">
+                    <picture>
+                        <source type="image/webp" srcset="https://images.unsplash.com/photo-1462536738427-074974c6c6d7?w=400&h=300&fit=crop&auto=format&webp">
+                        <img src="https://images.unsplash.com/photo-1462536738427-074974c6c6d7?w=400&h=300&fit=crop&auto=format" 
+                             alt="School library reading area" 
+                             loading="lazy">
+                    </picture>
+                    <div class="gallery-overlay">
+                        <h5>School Library</h5>
+                        <small>Reading and research space</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" aria-label="Image lightbox" role="dialog" aria-modal="true">
+        <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close lightbox">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="" style="max-width: 100%; max-height: 90vh;">
+        </div>
+    </div>
+    
+    <!-- Staff Section -->
+    <section id="staff" class="section-padding" aria-label="School Staff">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">Our Leadership</h2>
+                    <p>Dedicated educators committed to excellence</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="flip-left">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front bg-primary text-white d-flex flex-column justify-content-center align-items-center p-4">
+                                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&h=300&fit=crop&crop=face" 
+                                     class="rounded-circle mb-3" 
+                                     alt="School Founder portrait"
+                                     style="width: 120px; height: 120px; object-fit: cover;">
+                                <h4>Founder</h4>
+                                <p>B.Voc. Education</p>
+                                <small>Kyambogo University</small>
+                            </div>
+                            <div class="flip-card-back d-flex flex-column justify-content-center align-items-center p-4">
+                                <h4>Founder</h4>
+                                <p class="text-center">Bachelor of Vocational Studies with Education</p>
+                                <p class="text-center small">Founded St. Anthony Mutungo in 2011 with a vision for quality Christian education</p>
+                                <p><i class="fas fa-envelope me-2" aria-hidden="true"></i> founder@stanthonymutungo.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4" data-aos="flip-left" data-aos-delay="100">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front bg-primary text-white d-flex flex-column justify-content-center align-items-center p-4">
+                                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&h=300&fit=crop&crop=face" 
+                                     class="rounded-circle mb-3" 
+                                     alt="Head Teacher portrait"
+                                     style="width: 120px; height: 120px; object-fit: cover;">
+                                <h4>Ms. Sarah N.</h4>
+                                <p>Head Teacher</p>
+                                <small>M.Ed Educational Leadership</small>
+                            </div>
+                            <div class="flip-card-back d-flex flex-column justify-content-center align-items-center p-4">
+                                <h4>Ms. Sarah N.</h4>
+                                <p class="text-center">Head Teacher</p>
+                                <p class="text-center small">15+ years experience in primary education. Specializes in curriculum development and teacher training.</p>
+                                <p><i class="fas fa-envelope me-2" aria-hidden="true"></i> headteacher@stanthonymutungo.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4" data-aos="flip-left" data-aos-delay="200">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front bg-primary text-white d-flex flex-column justify-content-center align-items-center p-4">
+                                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=300&h=300&fit=crop&crop=face" 
+                                     class="rounded-circle mb-3" 
+                                     alt="Academic Coordinator portrait"
+                                     style="width: 120px; height: 120px; object-fit: cover;">
+                                <h4>Mr. David S.</h4>
+                                <p>Academic Coordinator</p>
+                                <small>B.Ed, Dip. Curriculum</small>
+                            </div>
+                            <div class="flip-card-back d-flex flex-column justify-content-center align-items-center p-4">
+                                <h4>Mr. David S.</h4>
+                                <p class="text-center">Academic Coordinator</p>
+                                <p class="text-center small">Oversees curriculum implementation and ensures alignment with national education standards.</p>
+                                <p><i class="fas fa-envelope me-2" aria-hidden="true"></i> academic@stanthonymutungo.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- News Section -->
+    <section id="news" class="section-padding bg-light" aria-label="School News and Events">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">News & Events</h2>
+                    <p>Latest updates and upcoming activities</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="card news-card h-100">
+                        <div class="card-body p-4">
+                            <span class="badge bg-primary mb-3">Upcoming</span>
+                            <h5 class="card-title">2025 Admissions Open</h5>
+                            <p class="card-text">Admissions for the 2025 academic year are now open. Limited slots available across all classes.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <small class="text-muted"><i class="far fa-calendar me-1" aria-hidden="true"></i> Deadline: Dec 15, 2024</small>
+                                <button class="btn btn-sm btn-primary" onclick="openAdmissionsForm()">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card news-card h-100">
+                        <div class="card-body p-4">
+                            <span class="badge bg-success mb-3">Achievement</span>
+                            <h5 class="card-title">Top PLE Performance</h5>
+                            <p class="card-text">Our Primary Seven candidates achieved 100% pass rate in the 2023 Primary Leaving Examinations.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <small class="text-muted"><i class="far fa-calendar me-1" aria-hidden="true"></i> March 2024</small>
+                                <button class="btn btn-sm btn-primary" onclick="showPLEResults()">View Results</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card news-card h-100">
+                        <div class="card-body p-4">
+                            <span class="badge bg-info mb-3">Event</span>
+                            <h5 class="card-title">Annual Sports Day</h5>
+                            <p class="card-text">Join us for our annual inter-house sports competition on November 25th, 2024.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <small class="text-muted"><i class="far fa-calendar me-1" aria-hidden="true"></i> Nov 25, 2024</small>
+                                <button class="btn btn-sm btn-primary" onclick="bookSportsDay()">Register</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding" aria-label="Contact Information">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">Contact Us</h2>
+                    <p>Get in touch for inquiries or to schedule a visit</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <div class="card">
+                        <div class="card-body p-4">
+                            <h3 class="card-title mb-4">Send a Message</h3>
+                            <form id="contactForm" onsubmit="submitContactForm(event)">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="name" class="form-label">Your Name *</label>
+                                        <input type="text" class="form-control" id="name" required aria-required="true">
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="phone" class="form-label">Phone Number *</label>
+                                        <input type="tel" class="form-control" id="phone" required aria-required="true">
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subject *</label>
+                                    <select class="form-select" id="subject" required aria-required="true">
+                                        <option value="">Select a subject</option>
+                                        <option value="admission">Admission Inquiry</option>
+                                        <option value="fee">Fee Payment</option>
+                                        <option value="tour">School Tour</option>
+                                        <option value="general">General Inquiry</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message *</label>
+                                    <textarea class="form-control" id="message" rows="5" required aria-required="true"></textarea>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="newsletter">
+                                        <label class="form-check-label" for="newsletter">
+                                            Subscribe to our newsletter for updates
+                                        </label>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary">
+                                    <span class="submit-text">Send Message</span>
+                                    <span class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h3 class="card-title mb-4">Contact Information</h3>
+                            
+                            <div class="d-flex mb-4">
+                                <i class="fas fa-map-marker-alt text-primary me-3 mt-1" aria-hidden="true"></i>
+                                <div>
+                                    <h5>Address</h5>
+                                    <p>St. Anthony Mutungo Nursery & Primary School<br>
+                                    Mutungo, Kampala<br>
+                                    Uganda</p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex mb-4">
+                                <i class="fas fa-phone text-primary me-3 mt-1" aria-hidden="true"></i>
+                                <div>
+                                    <h5>Phone Numbers</h5>
+                                    <p>
+                                        <a href="tel:+256774358857">+256 774 358857</a><br>
+                                        <a href="tel:+256752578565">+256 752 578565</a><br>
+                                        <a href="tel:+256782199475">+256 782 199475</a>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex mb-4">
+                                <i class="fas fa-envelope text-primary me-3 mt-1" aria-hidden="true"></i>
+                                <div>
+                                    <h5>Email</h5>
+                                    <p><a href="mailto:info@stanthonymutungo.com">info@stanthonymutungo.com</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex mb-4">
+                                <i class="fas fa-clock text-primary me-3 mt-1" aria-hidden="true"></i>
+                                <div>
+                                    <h5>School Hours</h5>
+                                    <p>Monday - Friday: 7:30 AM - 5:00 PM<br>
+                                    Saturday: 8:00 AM - 1:00 PM<br>
+                                    Sunday: Closed</p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex">
+                                <i class="fas fa-calendar-alt text-primary me-3 mt-1" aria-hidden="true"></i>
+                                <div>
+                                    <h5>Quick Links</h5>
+                                    <p>
+                                        <a href="#admissions" class="d-block">Admissions Form</a>
+                                        <a href="#programs" class="d-block">Program Details</a>
+                                        <a href="#fee-structure" class="d-block">Fee Structure</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-4">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-body p-0">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63876.58847526913!2d32.610461549999995!3d0.34752539999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbc0e6fb7b3ef%3A0xb293d470e2a2c8b2!2sBusiika!5e0!3m2!1sen!2sug!4v1699372372460!5m2!1sen!2sug" 
+                                width="100%" 
+                                height="400" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Location map of St. Anthony Mutungo School">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer" aria-label="Footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h3>ST. ANTHONY MUTUNGO</h3>
+                    <p class="mt-3">"Quality Education for Holistic Development"</p>
+                    <p>Nursery & Primary School<br>Founded 2011<br>Mutungo, Kampala</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><i class="fas fa-map-marker-alt me-2" aria-hidden="true"></i> Mutungo, Kampala</li>
+                        <li><i class="fas fa-phone me-2" aria-hidden="true"></i> +256 774 358857</li>
+                        <li><i class="fas fa-envelope me-2" aria-hidden="true"></i> info@stanthonymutungo.com</li>
+                        <li><i class="fas fa-clock me-2" aria-hidden="true"></i> Mon-Fri: 7:30 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Newsletter</h5>
+                    <p>Subscribe to get updates on school events and announcements.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Your email" aria-label="Email for newsletter">
+                        <button class="btn btn-primary" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2025 St. Anthony Mutungo Nursery & Primary School. All rights reserved.</p>
+                    <p class="small"><a href="/privacy">Privacy Policy</a> | <a href="/terms">Terms of Service</a> | <a href="/accessibility">Accessibility Statement</a></p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>Accredited by: Ministry of Education and Sports, Uganda</p>
+                    <p class="small">Designed with <i class="fas fa-heart text-danger" aria-hidden="true"></i> for quality education</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Sticky CTA Buttons -->
+    <div class="sticky-cta no-print">
+        <a href="#admissions" class="cta-button" aria-label="Apply for admission">
+            <i class="fas fa-pencil-alt" aria-hidden="true"></i> Apply Now
+        </a>
+        <button class="cta-button" onclick="openTourBooking()" aria-label="Book a school tour">
+            <i class="fas fa-calendar-alt" aria-hidden="true"></i> Book Tour
+        </button>
+    </div>
+    
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/256774358857?text=Hello%20St.%20Anthony%20Mutungo,%20I%20would%20like%20more%20information" 
+       class="whatsapp-float no-print" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+    
+    <!-- Admin Portal -->
+    <div class="admin-portal" id="adminPortal" role="dialog" aria-modal="true" aria-label="Admin Login Portal">
+        <div class="admin-login">
+            <h3 class="mb-4">Admin Portal</h3>
+            <form id="adminLoginForm">
+                <div class="mb-3">
+                    <label for="adminUsername" class="form-label">Username</label>
+                    <input type="text" class="form-control" id="adminUsername" required>
+                </div>
+                <div class="mb-3">
+                    <label for="adminPassword" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="adminPassword" required>
+                </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="rememberMe">
+                    <label class="form-check-label" for="rememberMe">Remember me</label>
+                </div>
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary flex-grow-1">Login</button>
+                    <button type="button" class="btn btn-secondary" onclick="closeAdminPortal()">Cancel</button>
+                </div>
+                <p class="text-center mt-3 mb-0">
+                    <a href="#" class="small">Forgot password?</a>
+                </p>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Payment Modal -->
+    <div class="payment-modal" id="paymentModal" role="dialog" aria-modal="true" aria-label="Payment Options">
+        <div class="payment-content">
+            <h3 class="mb-4">Pay School Fees</h3>
+            <div class="mb-4">
+                <label for="studentId" class="form-label">Student ID Number</label>
+                <input type="text" class="form-control" id="studentId" placeholder="Enter student ID">
+            </div>
+            <div class="mb-4">
+                <label class="form-label">Payment Method</label>
+                <div class="form-check mb-2">
+                    <input class="form-check-input" type="radio" name="paymentMethod" id="mobileMoney" checked>
+                    <label class="form-check-label" for="mobileMoney">
+                        <i class="fas fa-mobile-alt me-2" aria-hidden="true"></i> Mobile Money
+                    </label>
+                </div>
+                <div class="form-check mb-2">
+                    <input class="form-check-input" type="radio" name="paymentMethod" id="bankTransfer">
+                    <label class="form-check-label" for="bankTransfer">
+                        <i class="fas fa-university me-2" aria-hidden="true"></i> Bank Transfer
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="paymentMethod" id="creditCard">
+                    <label class="form-check-label" for="creditCard">
+                        <i class="fas fa-credit-card me-2" aria-hidden="true"></i> Credit Card
+                    </label>
+                </div>
+            </div>
+            <div class="mb-4">
+                <label for="amount" class="form-label">Amount (UGX)</label>
+                <input type="number" class="form-control" id="amount" value="1000000">
+            </div>
+            <div class="d-flex gap-2">
+                <button class="btn btn-primary flex-grow-1" onclick="processPayment()">Proceed to Pay</button>
+                <button class="btn btn-secondary" onclick="closePaymentModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Success Animation -->
+    <div class="success-animation" id="successAnimation" role="dialog" aria-modal="true" aria-label="Success Message">
+        <div class="text-center">
+            <div class="lottie-container">
+                <lottie-player src="https://assets5.lottiefiles.com/packages/lf20_evljdrxk.json" 
+                             background="transparent" 
+                             speed="1" 
+                             style="width: 150px; height: 150px;" 
+                             autoplay></lottie-player>
+            </div>
+            <h3 class="text-white mt-4">Success!</h3>
+            <p class="text-white" id="successMessage">Your message has been sent successfully.</p>
+            <button class="btn btn-light mt-3" onclick="closeSuccessAnimation()">Continue</button>
+        </div>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100,
+            disable: window.innerWidth < 768
+        });
+        
+        // Remove preloader
+        window.addEventListener('load', function() {
+            setTimeout(() => {
+                document.getElementById('preloader').style.opacity = '0';
+                setTimeout(() => {
+                    document.getElementById('preloader').style.display = 'none';
+                    initializeParticles();
+                    animateStats();
+                }, 500);
+            }, 1000);
+        });
+        
+        // Initialize Particles.js for hero section
+        function initializeParticles() {
+            if (document.getElementById('particles-js')) {
+                particlesJS('particles-js', {
+                    particles: {
+                        number: { value: 80, density: { enable: true, value_area: 800 } },
+                        color: { value: "#ffffff" },
+                        shape: { type: "circle" },
+                        opacity: { value: 0.5, random: true },
+                        size: { value: 3, random: true },
+                        line_linked: {
+                            enable: true,
+                            distance: 150,
+                            color: "#ffffff",
+                            opacity: 0.2,
+                            width: 1
+                        },
+                        move: {
+                            enable: true,
+                            speed: 2,
+                            direction: "none",
+                            random: true,
+                            straight: false,
+                            out_mode: "out",
+                            bounce: false
+                        }
+                    },
+                    interactivity: {
+                        detect_on: "canvas",
+                        events: {
+                            onhover: { enable: true, mode: "repulse" },
+                            onclick: { enable: true, mode: "push" },
+                            resize: true
+                        }
+                    },
+                    retina_detect: true
+                });
+            }
+        }
+        
+        // Animate stats counter
+        function animateStats() {
+            const statNumbers = document.querySelectorAll('.stat-number');
+            statNumbers.forEach(stat => {
+                const target = parseInt(stat.getAttribute('data-count'));
+                const increment = target / 100;
+                let current = 0;
+                
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        stat.textContent = target + (stat.getAttribute('data-count') === '100' ? '%' : '+');
+                        clearInterval(timer);
+                    } else {
+                        stat.textContent = Math.floor(current) + (stat.getAttribute('data-count') === '100' ? '%' : '+');
+                    }
+                }, 20);
+            });
+        }
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                    const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Update active nav link
+                    document.querySelectorAll('.nav-link').forEach(link => link.classList.remove('active'));
+                    this.classList.add('active');
+                }
+            });
+        });
+        
+        // Lightbox functionality
+        const galleryImages = [
+            'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200&h=800&fit=crop',
+            'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&h=800&fit=crop',
+            'https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=1200&h=800&fit=crop',
+            'https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=1200&h=800&fit=crop',
+            'https://images.unsplash.com/photo-1497636577773-f1231844b336?w=1200&h=800&fit=crop',
+            'https://images.unsplash.com/photo-1462536738427-074974c6c6d7?w=1200&h=800&fit=crop'
+        ];
+        
+        function openLightbox(index) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            
+            lightboxImg.src = galleryImages[index - 1];
+            lightboxImg.alt = 'Enlarged view of school image ' + index;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Close lightbox with ESC key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+                closeAdminPortal();
+                closePaymentModal();
+            }
+        });
+        
+        // Admin Portal
+        function openAdminPortal() {
+            document.getElementById('adminPortal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeAdminPortal() {
+            document.getElementById('adminPortal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Payment Modal
+        function openPaymentModal() {
+            document.getElementById('paymentModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closePaymentModal() {
+            document.getElementById('paymentModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        function processPayment() {
+            closePaymentModal();
+            showSuccess('Payment initiated successfully! You will receive a confirmation message.');
+        }
+        
+        // Contact Form Submission
+        async function submitContactForm(e) {
+            e.preventDefault();
+            
+            const submitBtn = e.target.querySelector('button[type="submit"]');
+            const submitText = submitBtn.querySelector('.submit-text');
+            const spinner = submitBtn.querySelector('.spinner-border');
+            
+            submitText.textContent = 'Sending...';
+            spinner.classList.remove('d-none');
+            submitBtn.disabled = true;
+            
+            // Simulate API call
+            setTimeout(() => {
+                showSuccess('Your message has been sent successfully! We will contact you soon.');
+                
+                submitText.textContent = 'Send Message';
+                spinner.classList.add('d-none');
+                submitBtn.disabled = false;
+                e.target.reset();
+            }, 1500);
+        }
+        
+        // Success Animation
+        function showSuccess(message) {
+            document.getElementById('successMessage').textContent = message;
+            document.getElementById('successAnimation').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeSuccessAnimation() {
+            document.getElementById('successAnimation').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Tour Booking
+        function openTourBooking() {
+            Swal.fire({
+                title: 'Book a School Tour',
+                html: `
+                    <div class="mb-3">
+                        <label class="form-label">Preferred Date</label>
+                        <input type="date" class="form-control" id="tourDate" min="${new Date().toISOString().split('T')[0]}">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Preferred Time</label>
+                        <select class="form-select" id="tourTime">
+                            <option value="09:00">09:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="14:00">02:00 PM</option>
+                            <option value="15:30">03:30 PM</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Number of Visitors</label>
+                        <input type="number" class="form-control" id="visitors" min="1" max="5" value="1">
+                    </div>
+                `,
+                showCancelButton: true,
+                confirmButtonText: 'Book Tour',
+                cancelButtonText: 'Cancel',
+                preConfirm: () => {
+                    const date = document.getElementById('tourDate').value;
+                    const time = document.getElementById('tourTime').value;
+                    const visitors = document.getElementById('visitors').value;
+                    
+                    if (!date) {
+                        Swal.showValidationMessage('Please select a date');
+                        return false;
+                    }
+                    
+                    return { date, time, visitors };
+                }
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    showSuccess('Tour booked successfully! We will confirm via phone.');
+                }
+            });
+        }
+        
+        // Admissions Form
+        function openAdmissionsForm() {
+            Swal.fire({
+                title: 'Admissions Form',
+                html: `
+                    <div class="mb-3">
+                        <label class="form-label">Child's Name</label>
+                        <input type="text" class="form-control" id="childName" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Date of Birth</label>
+                        <input type="date" class="form-control" id="dob" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Grade Applying For</label>
+                        <select class="form-select" id="grade">
+                            <option value="nursery">Nursery</option>
+                            <option value="p1">Primary 1</option>
+                            <option value="p2">Primary 2</option>
+                            <option value="p3">Primary 3</option>
+                            <option value="p4">Primary 4</option>
+                            <option value="p5">Primary 5</option>
+                            <option value="p6">Primary 6</option>
+                            <option value="p7">Primary 7</option>
+                        </select>
+                    </div>
+                `,
+                showCancelButton: true,
+                confirmButtonText: 'Submit Application',
+                cancelButtonText: 'Cancel',
+                preConfirm: () => {
+                    const name = document.getElementById('childName').value;
+                    const dob = document.getElementById('dob').value;
+                    
+                    if (!name || !dob) {
+                        Swal.showValidationMessage('Please fill all required fields');
+                        return false;
+                    }
+                    
+                    return { name, dob };
+                }
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    showSuccess('Application submitted! We will contact you for next steps.');
+                }
+            });
+        }
+        
+        // PLE Results
+        function showPLEResults() {
+            Swal.fire({
+                title: '2023 PLE Results',
+                html: `
+                    <div class="text-center">
+                        <h3 class="text-success">100% Pass Rate</h3>
+                        <div class="row mt-4">
+                            <div class="col-6">
+                                <h5>Division 1</h5>
+                                <h2 class="text-primary">65%</h2>
+                            </div>
+                            <div class="col-6">
+                                <h5>Division 2</h5>
+                                <h2 class="text-primary">35%</h2>
+                            </div>
+                        </div>
+                        <p class="mt-4">All 120 candidates passed to join secondary school</p>
+                    </div>
+                `,
+                confirmButtonText: 'Excellent!'
+            });
+        }
+        
+        // Sports Day Registration
+        function bookSportsDay() {
+            Swal.fire({
+                title: 'Sports Day Registration',
+                text: 'Register your child for the annual sports day competition',
+                input: 'text',
+                inputLabel: 'Child\'s Name',
+                inputPlaceholder: 'Enter child\'s full name',
+                showCancelButton: true,
+                confirmButtonText: 'Register',
+                cancelButtonText: 'Cancel'
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    showSuccess('Registered successfully for Sports Day!');
+                }
+            });
+        }
+        
+        // PWA Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/service-worker.js').then(
+                    registration => {
+                        console.log('ServiceWorker registration successful');
+                    },
+                    error => {
+                        console.log('ServiceWorker registration failed: ', error);
+                    }
+                );
+            });
+        }
+        
+        // Offline detection
+        window.addEventListener('online', () => {
+            document.body.classList.remove('offline');
+            Swal.fire({
+                title: 'Back Online',
+                text: 'Your connection has been restored.',
+                icon: 'success',
+                timer: 2000,
+                showConfirmButton: false
+            });
+        });
+        
+        window.addEventListener('offline', () => {
+            document.body.classList.add('offline');
+            Swal.fire({
+                title: 'Offline',
+                text: 'You are currently offline. Some features may not be available.',
+                icon: 'warning',
+                timer: 3000,
+                showConfirmButton: false
+            });
+        });
+        
+        // Keyboard navigation for accessibility
+        document.addEventListener('keydown', function(e) {
+            // Tab key navigation focus style
+            if (e.key === 'Tab') {
+                document.body.classList.add('keyboard-navigation');
+            }
+        });
+        
+        document.addEventListener('mousedown', function() {
+            document.body.classList.remove('keyboard-navigation');
+        });
+        
+        // Lazy loading for images
+        if ('IntersectionObserver' in window) {
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src;
+                        img.classList.add('loaded');
+                        observer.unobserve(img);
+                    }
+                });
+            });
+            
+            document.querySelectorAll('img[data-src]').forEach(img => imageObserver.observe(img));
+        }
+        
+        // Print functionality
+        window.printPage = function() {
+            window.print();
+        };
+        
+        // Share functionality
+        window.sharePage = function() {
+            if (navigator.share) {
+                navigator.share({
+                    title: document.title,
+                    text: 'Check out St. Anthony Mutungo Nursery and Primary School',
+                    url: window.location.href
+                });
+            } else {
+                // Fallback for browsers that don't support Web Share API
+                Swal.fire({
+                    title: 'Share',
+                    text: 'Copy the link to share',
+                    input: 'text',
+                    inputValue: window.location.href,
+                    showCancelButton: true,
+                    confirmButtonText: 'Copy',
+                    cancelButtonText: 'Close'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        navigator.clipboard.writeText(window.location.href);
+                        Swal.fire('Copied!', 'Link copied to clipboard', 'success');
+                    }
+                });
+            }
+        };
+    </script>
+</body>
+</html>
